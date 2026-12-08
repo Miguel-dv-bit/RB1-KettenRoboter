@@ -1,4 +1,4 @@
-# Verkabelung & Stromfluss (RB1-KettenRoboter)
+# Verkabelung & Stromfluss
 
 ## 1. Stromversorgung (7,4 V LiPo)
 * **Akku zu Motor Shield:** Der 7,4-V-LiPo-Akku (4000 mAh) versorgt das Arduino Motor Shield über die Schraubklemmen (`Vin` / `GND`).
