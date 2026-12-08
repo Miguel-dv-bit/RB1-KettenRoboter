@@ -1,3 +1,8 @@
+ * Projekt: RB1-KettenRoboter
+ * Hinweis zu den Kopf-Servos: Noch nicht im Code integriert, da ich noch auf stärkere Servos warte.
+ * Der aktuelle Aufbau nutzt testweise SG90-Servos, die aber zu wenig Power für den Kopf haben.
+
+
 #include "WiFiS3.h"
 char ssid[] = "******";        
 char pass[] = "******";    
