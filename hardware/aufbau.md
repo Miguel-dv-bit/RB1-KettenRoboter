@@ -19,4 +19,7 @@ Der RB1 ist ein kettengetriebener Roboter mit eigenkonstruiertem Oberbau, Hals u
 ## Stromversorgung
 - **Energiequelle:** 7,4 V LiPo-Akku (2S) mit 4000 mAh Kapazität
 - **Verteilung:** Der Akku speist direkt das Arduino Motor Shield, welches den Arduino UNO R4 WiFi, das Shield selbst, die vier Antriebsmotoren sowie Sensorik versorgt.
-```[cite: 1, 2]
+- 
+## Geplante Ausbaustufe (Zukunft)
+- **LiDAR-System:** Ergänzung bzw. Erweiterung der Sensorik um ein LiDAR für genauere Umgebungserfassung und Kartierung/Navigation.
+- **Raspberry Pi (übergeordnete Logik):** Integration eines Raspberry Pi (z. B. aktuelles/künftiges Modell) zur Verarbeitung der LiDAR-Daten sowie für komplexere Steuerungs- und Entscheidungslogik. Der Arduino UNO R4 WiFi kann dann z. B. weiterhin als Echtzeit-Schnittstelle für Motor Shield, Sensoren und Aktoren dienen.
