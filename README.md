@@ -12,6 +12,7 @@ Kettengetriebener Roboter mit eigenkonstruiertem Oberbau, Hals und Kopf auf eine
   - [`hardware/pinout.md`](hardware/pinout.md) – Pinbelegung am Arduino UNO R4 WiFi inklusive Platzhaltern für Servos und Status-LED
 - **`media/`** – Fotos, Videos und Ansichten des Aufbaus und der Kopfmechanik.
 
-## Credits & Hinweise
+## Hinweise
 - **Basis-Fahrwerk / externe 3D-Teile:** *(Hier die Namen/Links der ursprünglichen Ersteller eintragen, deren Fahrwerk bzw. externe Vorlagen genutzt wurden – ohne deren CAD-Dateien direkt hochzuladen.)*
 - **Aktueller Stand:** Fahrwerk, Stromversorgung, Ultraschallsensor und Grund-Firmware laufen; der Kopf ist mechanisch aufgebaut (Drehkranz + Streben/Servos) und wartet auf stärkere Servos.
+- **Geplante Erweiterungen:** Stärkere Servos für den Kopf sowie perspektivisch ein LiDAR-System und ein Raspberry Pi für LiDAR-Auswertung und übergeordnete Logik.
