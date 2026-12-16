@@ -18,7 +18,7 @@
 - **Stromversorgung:** `5V` und `GND`
 
 ## Kopf-Servos & Status-LED
-- **Servo Drehung (Zahnkranz / Pan):** Pin `7`
-- **Servo Kopf / Neigung:** Pin `2` / `10`
+- **Servo Drehung (Zahnkranz / Pan):** Pin `5`
+- **Servo Kopf / Neigung:** Pin `5` / `10`
 - **Grüne Status-LED (Oberbau):** Pin `Gnd` / `V+` weil sie durchgehend leuchten wenn er im Betrieb ist.
 
